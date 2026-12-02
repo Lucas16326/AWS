@@ -10,3 +10,4 @@
 <img width="1919" height="1006" alt="螢幕擷取畫面 2026-11-11 154034" src="https://github.com/user-attachments/assets/60c201b7-fcd9-4421-bdb3-1f8f12efecf6" />
 <img width="1162" height="671" alt="image" src="https://github.com/user-attachments/assets/3c201caf-f4af-48a3-a886-b88990bc27ab" />
 <img width="1667" height="867" alt="image" src="https://github.com/user-attachments/assets/9c94dbb1-42b3-494a-99c8-979624864913" />
+<img width="1895" height="1060" alt="image" src="https://github.com/user-attachments/assets/87c7a55a-025d-46ba-b837-e8be559d6fd3" />
